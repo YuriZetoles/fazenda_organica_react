@@ -7,12 +7,12 @@ import Footer from './components/footer'
 
 function App() {
   const cards = [
-    { id: 1, image: '/images/uva.png', title: 'Produção de uva', description: 'Produção de uva em ambiente controlado e orgânico.' },
-    { id: 2, image: '/images/gado.jpg', title: 'Gado de corte', description: 'Rebanho selecionado para carne de qualidade.' },
-    { id: 3, image: '/images/laranja.png', title: 'Produção de laranja', description: 'Pomares com manejo sustentável.' },
-    { id: 4, image: '/images/ovelha.png', title: 'Caprinos', description: 'Criação com práticas regenerativas.' },
-    { id: 5, image: '/images/galinha.png', title: 'Produção de ovos', description: 'Galinha caipira em sistema livre.' },
-    { id: 6, image: '/images/tomate.png', title: 'Produção de tomate', description: 'Tomates frescos e sem agrotóxicos.' }
+    { id: 1, image: '/images/uva.png', title: 'Produção de uva', description: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Etiam eu egestas felis, et auctor neque. Vestibulum vel lorem velit. Sed ut fermentum odio.' },
+    { id: 2, image: '/images/gado.jpg', title: 'Gado de corte', description: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Etiam eu egestas felis, et auctor neque. Vestibulum vel lorem velit. Sed ut fermentum odio.' },
+    { id: 3, image: '/images/laranja.png', title: 'Produção de laranja', description: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Etiam eu egestas felis, et auctor neque. Vestibulum vel lorem velit. Sed ut fermentum odio.' },
+    { id: 4, image: '/images/ovelha.png', title: 'Caprinos', description: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Etiam eu egestas felis, et auctor neque. Vestibulum vel lorem velit. Sed ut fermentum odio.' },
+    { id: 5, image: '/images/galinha.png', title: 'Produção de ovos', description: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Etiam eu egestas felis, et auctor neque. Vestibulum vel lorem velit. Sed ut fermentum odio.' },
+    { id: 6, image: '/images/tomate.png', title: 'Produção de tomate', description: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Etiam eu egestas felis, et auctor neque. Vestibulum vel lorem velit. Sed ut fermentum odio.' }
   ];
 
   return (
